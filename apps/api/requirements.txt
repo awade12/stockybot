@@ -1,0 +1,24 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg2-binary
+python-dotenv
+alembic
+pydantic
+pydantic-settings
+bcrypt
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+email-validator
+resend
+psutil
+openai
+
+
+
+
+# python -m venv .venv
+# source .venv/bin/activate
+# pip install -r requirements.txt
+# uvicorn app:app --reload --host 0.0.0.0 --port 30012
