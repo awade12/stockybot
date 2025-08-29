@@ -16,6 +16,8 @@ psutil
 openai
 typer[all]
 rich
+httpx
+apscheduler
 
 
 
